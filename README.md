@@ -110,7 +110,7 @@ python3 -m linkage learn --triage out/triage.csv --aliases aliases.csv --master 
 
 This is a from-scratch rebuild of one piece of my work on a retail field-sales program. No employer code or data is in this repo.
 
-For a 172-store retail pilot in Mexico, I built the executive-reporting pipeline from zero in one week: a weekly ingest, a 5-pass fuzzy/typo name matcher that resolves cross-source mismatches, retail-chain attribution, a self-healing roster, a triage UI for unmapped records, and an auto-generated leadership deck. It cut manual slide maintenance about 90%.
+For a 172-store retail pilot in Mexico, I built the executive-reporting pipeline from zero in one week: a weekly ingest, a 5-pass fuzzy/typo name matcher that resolves cross-source mismatches, retail-chain attribution, a self-healing roster, a triage UI for unmapped records, and an auto-generated leadership deck. It took the weekly slide work from 4-6 hours to under an hour.
 
 ## License
 
