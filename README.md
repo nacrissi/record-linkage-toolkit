@@ -67,7 +67,7 @@ Each row goes through the passes in order and stops at the first one that matche
 ```
 linkage/
   normalize.py      text cleanup and abbreviation expansion
-  jaro_winkler.py   string similarity, written from scratch
+  jaro_winkler.py   string similarity, no outside library
   passes.py         the five passes, one small function each
   matcher.py        runs the passes, writes matches, triage and the report
   learn.py          turns triage decisions into aliases
@@ -108,7 +108,7 @@ python3 -m linkage learn --triage out/triage.csv --aliases aliases.csv --master 
 
 ## The real story
 
-This is a from-scratch rebuild of one piece of my work on a retail field-sales program. No employer code or data is in this repo.
+This is a new rebuild of one piece of my work on a retail field-sales program. I built it with AI tools and QC'd it. No employer code or data is in this repo.
 
 For a 172-store retail pilot in Mexico, I built the executive-reporting pipeline from zero in one week: a weekly ingest, a 5-pass fuzzy/typo name matcher that resolves cross-source mismatches, retail-chain attribution, a self-healing roster, a triage UI for unmapped records, and an auto-generated leadership deck. It took the weekly slide work from 4-6 hours to under an hour.
 

@@ -1,4 +1,4 @@
-"""Jaro and Jaro-Winkler string similarity, implemented from scratch.
+"""Jaro and Jaro-Winkler string similarity, implemented in this file.
 
 Standard library only. No third-party fuzzy-matching packages.
 
